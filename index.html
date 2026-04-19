@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sealed — Privacy Policy</title>
+  <style>
+    :root {
+      --cream: #f5ede0;
+      --cream-dark: #efe4d2;
+      --parchment: #ead5c8;
+      --espresso: #2b1f12;
+      --cocoa: #5c4326;
+      --mocha: #6b5a45;
+      --wax: #a06a36;
+      --border: #d7c7ae;
+      --muted: #84746b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--cream);
+      color: var(--espresso);
+      font-family: ui-serif, "New York", "Iowan Old Style", "Apple Garamond", "Baskerville", "Times New Roman", serif;
+      font-size: 17px;
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 0 18px;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 0 96px;
+    }
+    .seal {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 32%, var(--wax), #7c4f1f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 22px;
+      box-shadow: 0 2px 6px rgba(120, 78, 35, 0.25);
+    }
+    .seal::after {
+      content: "🔒";
+      font-size: 26px;
+      filter: grayscale(1) brightness(2);
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      text-align: center;
+      margin: 0 0 6px;
+      letter-spacing: -0.5px;
+    }
+    .sub {
+      text-align: center;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 44px;
+      font-size: 15px;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 36px 0 10px;
+      letter-spacing: -0.2px;
+    }
+    p {
+      margin: 0 0 14px;
+      color: var(--espresso);
+    }
+    .lede {
+      font-size: 19px;
+      color: var(--cocoa);
+      font-style: italic;
+      padding: 18px 22px;
+      background: var(--cream-dark);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 0 0 36px;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 0 0 14px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .meta {
+      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--cocoa); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="seal"></div>
+    <h1>Sealed</h1>
+    <p class="sub">Privacy Policy</p>
+
+    <p class="lede">
+      Sealed does not collect, transmit, or share any personal data. Everything you write, record, or save lives only on your device.
+    </p>
+
+    <h2>What Sealed stores</h2>
+    <p>
+      The text and voice messages you create, along with their unlock dates, are stored in the app's private sandbox on your iPhone using Apple's on-device storage (SwiftData and the local file system). They never leave your device.
+    </p>
+
+    <h2>What Sealed does not do</h2>
+    <ul>
+      <li>No account, login, or sign-up.</li>
+      <li>No analytics, tracking, or advertising SDKs.</li>
+      <li>No data uploaded to any server.</li>
+      <li>No third-party services.</li>
+      <li>No access to your contacts, photos, location, or calendar.</li>
+    </ul>
+
+    <h2>Microphone</h2>
+    <p>
+      If you choose to record a voice message, Sealed asks for permission to use the microphone. Recordings are saved as audio files in the app's local sandbox and never transmitted. You can deny or revoke microphone access at any time in iOS Settings.
+    </p>
+
+    <h2>Notifications</h2>
+    <p>
+      Sealed schedules local notifications on your device so it can remind you when a sealed message is ready to open. These notifications are generated entirely on your iPhone — no push server, no remote service, no notification routing through Sealed or any third party.
+    </p>
+
+    <h2>Deletion</h2>
+    <p>
+      You can delete any individual message from inside the app. To remove everything Sealed has ever stored, simply uninstall the app — iOS will erase all of its data, including every message and voice recording.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      Sealed is suitable for all ages. It does not collect data from anyone, including children.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy ever changes, the updated version will be posted at this URL. Because Sealed has no servers, there is nothing to retroactively notify you about.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about privacy: <a href="mailto:kris_fagerlie@hotmail.com">kris_fagerlie@hotmail.com</a>.
+    </p>
+
+    <p class="meta">
+      Last updated: April 19, 2026
+    </p>
+  </div>
+</body>
+</html>
